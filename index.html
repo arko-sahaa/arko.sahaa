@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arendam Saha Arko | Links</title>
+  <style>
+    :root{
+      --bg:#0f172a;--card:#1e293b;--accent:#06b6d4;--text:#f1f5f9;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,'Noto Sans',sans-serif;
+      background:linear-gradient(180deg,var(--bg),#020617);
+      color:var(--text);
+      min-height:100vh;
+      display:flex;align-items:center;justify-content:center;
+      padding:32px;
+    }
+    .wrap{width:100%;max-width:450px;text-align:center}
+    .avatar{
+      width:110px;height:110px;border-radius:50%;
+      margin:0 auto 14px;
+      background:linear-gradient(135deg,#0ea5a4,#7c3aed);
+      display:flex;align-items:center;justify-content:center;
+      color:white;font-weight:700;font-size:34px;
+      box-shadow:0 6px 20px rgba(2,6,23,.6);
+    }
+    h1{font-size:22px;margin-bottom:4px}
+    p.role{color:#cbd5e1;margin-bottom:18px;font-size:15px}
+    .links{display:grid;gap:10px}
+    a.link{
+      text-decoration:none;
+      background:var(--card);
+      color:var(--text);
+      padding:14px;
+      border-radius:12px;
+      display:flex;align-items:center;gap:12px;
+      transition:transform .12s,box-shadow .12s;
+      box-shadow:0 4px 12px rgba(0,0,0,.4);
+    }
+    a.link:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.5)}
+    .icon{font-size:20px;width:32px;text-align:center}
+    footer{margin-top:22px;color:#94a3b8;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="avatar">A</div>
+    <h1>Arendam Saha Arko</h1>
+    <p class="role">Civil Engineer</p>
+
+    <div class="links">
+      <a class="link" href="https://www.facebook.com/share/1Ec1wf9CdA/" target="_blank" rel="noopener">
+        <span class="icon">📘</span> Facebook
+      </a>
+      <a class="link" href="https://www.instagram.com/arko.sahaa?igsh=anQycWJ2d3EwNWVl" target="_blank" rel="noopener">
+        <span class="icon">📸</span> Instagram
+      </a>
+      <a class="link" href="https://x.com/arko_sahaa?t=5EFjDpHkZmS1dxV1LNZotA&s=09" target="_blank" rel="noopener">
+        <span class="icon">🐦</span> Twitter / X
+      </a>
+      <a class="link" href="https://www.linkedin.com/in/arko-sahaa?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener">
+        <span class="icon">💼</span> LinkedIn
+      </a>
+      <a class="link" href="https://www.snapchat.com/add/arko.sahaa?share_id=ukn8xXDCHiQ&locale=en-GB" target="_blank" rel="noopener">
+        <span class="icon">👻</span> Snapchat
+      </a>
+      <a class="link" href="https://www.threads.com/@arko.sahaa" target="_blank" rel="noopener">
+        <span class="icon">🧵</span> Threads
+      </a>
+    </div>
+
+    <footer>© <span id="year"></span> Arendam Saha Arko</footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
